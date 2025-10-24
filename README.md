@@ -37,7 +37,7 @@ main (production-ready code)
 ```bash
 # Clone repository
 git clone https://github.com/gauravbalpande/nodejs-git-3.git
-cd devops-git-project
+cd nodejs-git-3
 
 # Check current branch
 git branch
@@ -87,6 +87,5 @@ git tag -a v1.0.0 -m "Release version 1.0.0"
 git push origin v1.0.0
 ```
 
-## 🏷️ Commit Convention
 
-We follow [Conventional Commits](https://www.conventionalcommits.org/):
+##### ending and testing PR
